@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Mosaic LIMS — Data Migration Defect Burn-Down</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,"Segoe UI",system-ui,sans-serif;font-size:14px;line-height:1.6;color:#1f2328;background:#f4f6f9}
+.wrap{max-width:1160px;margin:0 auto;padding:20px 16px 64px}
+.hdr{background:linear-gradient(135deg,#312e81 0%,#4f46e5 100%);color:#fff;border-radius:10px;padding:24px 28px 20px;margin-bottom:22px}
+.hdr h1{font-size:21px;font-weight:700;margin-bottom:4px}
+.hdr .sub{font-size:12px;color:#c7d2fe;margin-top:3px}
+.hdr .meta{font-size:11px;color:#e0e7ff;margin-top:6px}
+.kpis{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px;justify-content:center}
+.kpi{background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:16px 14px;text-align:center;min-width:110px;flex:0 0 auto;max-width:170px}
+.kpi .n{font-size:26px;font-weight:700;line-height:1;margin-bottom:3px}
+.kpi .l{font-size:11px;color:#6b7280;font-weight:500}
+.blue .n{color:#2563eb}.green .n{color:#16a34a}.red .n{color:#dc2626}.ora .n{color:#d97706}.pur .n{color:#7c3aed}.grey .n{color:#9ca3af}
+.sec{background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:20px;margin-bottom:20px}
+.stitle{font-size:14px;font-weight:700;padding-bottom:10px;border-bottom:2px solid #f3f4f6;margin-bottom:16px;color:#111827}
+.note{font-size:11px;color:#6b7280;margin-bottom:10px}
+.two-col{display:grid;grid-template-columns:240px 1fr;gap:18px;align-items:center}
+@media(max-width:820px){.two-col{grid-template-columns:1fr}}
+.mt{width:100%;border-collapse:collapse;font-size:12px}
+.mt th{background:#f9fafb;padding:8px 10px;text-align:left;font-weight:700;color:#6b7280;border-bottom:2px solid #e5e7eb;font-size:10px;text-transform:uppercase;letter-spacing:.4px;white-space:nowrap}
+.mt td{padding:7px 10px;border-bottom:1px solid #f3f4f6;vertical-align:top}
+.mt tr:last-child td{border-bottom:none}
+.sx{overflow-x:auto}
+.badge{display:inline-block;padding:2px 7px;border-radius:4px;font-size:10px;font-weight:600;white-space:nowrap}
+.green-b{background:#dcfce7;color:#15803d}.red-b{background:#fee2e2;color:#b91c1c}
+.ora-b{background:#fff7ed;color:#c2410c;border:1px solid #fed7aa}.blue-b{background:#dbeafe;color:#1d4ed8;border:1px solid #bfdbfe}
+.grey-b{background:#f1f5f9;color:#475569}.pur-b{background:#ede9fe;color:#6d28d9}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:11px;color:#374151;margin-bottom:8px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.empty{padding:22px;text-align:center;color:#6b7280;font-size:13px;background:#f9fafb;border-radius:8px}
+.foot{font-size:11px;color:#6b7280;margin-top:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="hdr">
+  <h1>Mosaic LIMS — Data Migration Defect Burn-Down</h1>
+  <div class="sub">Phase 1 Data Migration &amp; Replication Testing &nbsp;·&nbsp; Project: UK Biobank &nbsp;·&nbsp; Source: Azure DevOps (ukbiobank / Mosaic)</div>
+  <div class="meta">Generated: 09 Dec 2026 &nbsp;·&nbsp; Prepared by: Satishkumar Sarathi Pillai</div>
+</div>
+
+<div class="kpis"><div class="kpi red"><div class="n">0</div><div class="l">Defects Raised</div></div><div class="kpi red"><div class="n">0</div><div class="l">Open (incl. Resolved)</div></div><div class="kpi pur"><div class="n">0</div><div class="l">Resolved — Awaiting Retest</div></div><div class="kpi green"><div class="n">0</div><div class="l">Closed</div></div><div class="kpi ora"><div class="n">0</div><div class="l">Open P1 / P2</div></div><div class="kpi blue"><div class="n">0d</div><div class="l">Avg Age (Open)</div></div><div class="kpi blue"><div class="n">0d</div><div class="l">Avg Days to Close</div></div><div class="kpi blue"><div class="n">0.00</div><div class="l">Defects per Executed Test</div></div></div>
+<div class="sec"><div class="stitle">Defect Burn-Down</div>
+  <div class="note">Weekly view (Monday start). Open = Raised − Closed; Resolved defects stay open until retested and Closed.</div><div class="empty">No Data Migration defects have been raised yet. The burn-down will populate automatically once the first defect is logged against a Data Migration test case, tagged with a configured DM tag, or raised under the Data Migration iteration.</div></div>
+<div class="sec"><div class="stitle">Defects by Module</div>
+  <div class="sx"><table class="mt"><thead><tr><th>Module</th><th>Status</th><th>Raised</th><th>Open</th><th>Closed</th><th>Open P1/P2</th><th>Defects / Executed Test</th></tr></thead><tbody><tr><td><strong>01 - Participant</strong></td><td><span class="badge green-b">Complete</span></td><td>0</td><td>0</td><td>0</td><td>0</td>
+      <td>0.00</td></tr><tr><td><strong>02 - NOTES</strong></td><td><span class="badge pur-b">In Execution</span></td><td>0</td><td>0</td><td>0</td><td>0</td>
+      <td>0.00</td></tr><tr><td><strong>03 - Audit History</strong></td><td><span class="badge grey-b">Not Started</span></td><td>0</td><td>0</td><td>0</td><td>0</td>
+      <td>—</td></tr><tr><td><strong>04 - Test (DNA QC)</strong></td><td><span class="badge grey-b">Not Started</span></td><td>0</td><td>0</td><td>0</td><td>0</td>
+      <td>—</td></tr><tr><td><strong>05 - Test &amp; Result Objervations</strong></td><td><span class="badge grey-b">Not Started</span></td><td>0</td><td>0</td><td>0</td><td>0</td>
+      <td>—</td></tr><tr><td><strong>06 - Result (Ex Neg)</strong></td><td><span class="badge grey-b">Not Started</span></td><td>0</td><td>0</td><td>0</td><td>0</td>
+      <td>—</td></tr><tr><td><strong>07 - Sample</strong></td><td><span class="badge grey-b">Not Started</span></td><td>0</td><td>0</td><td>0</td><td>0</td>
+      <td>—</td></tr><tr><td><strong>08 - Test (Ex Neg)</strong></td><td><span class="badge grey-b">Not Started</span></td><td>0</td><td>0</td><td>0</td><td>0</td>
+      <td>—</td></tr><tr><td><strong>09 - Result (DNA QC)</strong></td><td><span class="badge grey-b">Not Started</span></td><td>0</td><td>0</td><td>0</td><td>0</td>
+      <td>—</td></tr><tr><td><strong>10 - Hamilton Location Processing</strong></td><td><span class="badge grey-b">Not Started</span></td><td>0</td><td>0</td><td>0</td><td>0</td>
+      <td>—</td></tr><tr><td><strong>11 - Plate</strong></td><td><span class="badge grey-b">Not Started</span></td><td>0</td><td>0</td><td>0</td><td>0</td>
+      <td>—</td></tr></tbody></table></div></div>
+<div class="sec"><div class="stitle">Open Defects (0)</div>
+  <div class="empty">No open Data Migration defects.</div></div>
+<div class="sec"><div class="stitle">Recently Closed Defects (latest 25 of 0)</div>
+  <div class="empty">No closed Data Migration defects yet.</div></div>
+<div class="foot">Scope: bugs linked to Data Migration test cases, bugs under iteration "Mosaic\Phase 1\Data Migration and Replication", and bugs tagged DM. Module attribution uses the linked test case, falling back to a tag matching the module name (e.g. DM_Participant); otherwise "Unattributed".</div>
+</div>
+</body>
+</html>
